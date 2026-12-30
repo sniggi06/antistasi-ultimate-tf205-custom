@@ -19,13 +19,13 @@ class CfgVehicles
 		{
 			class TF205_hh60g
 			{
-				displayName = "[TF205] HH-60W Pavehawk";
+				displayName = "[TF205] HH-60W Pavehawk clean";
 				author = "TF205";
 				textures[] = {
 					"","","","","","","","","","","","","","","","",
-					"my_unit_skins\data\hh60g\[TF205]_HH-60W_Hull_Main_co.paa",
-					"my_unit_skins\data\hh60g\[TF205]_HH-60W_Misc_co.paa",
-					"my_unit_skins\data\hh60g\[TF205]_HH-60W_Hull_Tail_co.paa",
+					"my_unit_skins\data\hh60g_clean\[TF205]_HH-60W_Hull_Main_co.paa",
+					"my_unit_skins\data\hh60g_clean\[TF205]_HH-60W_Misc_co.paa",
+					"my_unit_skins\data\hh60g_clean\[TF205]_HH-60W_Hull_Tail_co.paa",
 					"a3\ui_f\data\IGUI\Cfg\Targeting\Empty_ca.paa"
 				};
 				materials[] = {

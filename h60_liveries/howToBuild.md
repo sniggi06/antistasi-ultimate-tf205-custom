@@ -12,7 +12,7 @@ Neue liveries in den Mod einbinden:
 Mod builden um zu testen
 - Arma 3 Tools auf Steam installieren
 - Im Start-Menü davon "Addon Builder" auswählen
-- einen `/h60_liveries/@my_unit_skins/addons`-ordner anlegen
+- einen `h60_liveries/build/@my_unit_skins/addons`-ordner anlegen
 - Im Addon Builder mit folgenden Einstellungen builden:
     - Addon Source Directory: ....WASAUCHIMMER.../h60_liveries/src/my_unit_skins
     - Destination directory: ....WASAUCHIMMER.../h60_liveries/build/@my_unit_skins/addons

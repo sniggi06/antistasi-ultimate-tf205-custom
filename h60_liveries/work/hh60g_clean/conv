@@ -1,0 +1,9 @@
+#!/bin/bash
+
+rm \[TF205\]_HH-60W_Hull_Main_co.paa
+rm \[TF205\]_HH-60W_Hull_Tail_co.paa
+rm \[TF205\]_HH-60W_Misc_co.paa
+
+hemtt utils paa convert \[TF205\]_HH-60W_Hull_Main_co.png \[TF205\]_HH-60W_Hull_Main_co.paa
+hemtt utils paa convert \[TF205\]_HH-60W_Hull_Tail_co.png \[TF205\]_HH-60W_Hull_Tail_co.paa
+hemtt utils paa convert \[TF205\]_HH-60W_Misc_co.png \[TF205\]_HH-60W_Misc_co.paa
